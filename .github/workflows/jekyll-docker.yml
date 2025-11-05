@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAYONARA - Página Principal</title>
+    <!-- Carga de Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carga de la fuente Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'sayonara-blue': '#5B7C99',
+                        'sayonara-dark': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+    <!-- Header y Navegación --><header class="bg-sayonara-dark text-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo --><a href="#inicio" class="flex-shrink-0">
+                <img src="SAYONARA.png" 
+                     alt="Logo SAYONARA" 
+                     class="h-10 md:h-12"
+                     onerror="this.style.display='none'; this.parentElement.innerHTML = '<span class=\'text-2xl font-bold\'>SAYONARA</span>'">
+            </a>
+            
+            <!-- Menú para Desktop --><div class="hidden md:flex items-center space-x-6">
+                <a href="#inicio" class="hover:text-sayonara-blue transition duration-300">Inicio</a>
+                <a href="#productos" class="hover:text-sayonara-blue transition duration-300">Productos</a>
+                <a href="#quienes-somos" class="hover:text-sayonara-blue transition duration-300">Quiénes Somos</a>
+                <a href="#contacto" class="bg-sayonara-blue hover:bg-opacity-80 text-white font-semibold px-4 py-2 rounded-lg transition duration-300">Contacto</a>
+            </div>
+            
+            <!-- Botón de Menú Móvil --><div class="md:hidden">
+                <button id="menu-button" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Menú Móvil --><div id="mobile-menu" class="md:hidden hidden bg-sayonara-dark absolute w-full z-40">
+            <a href="#inicio" class="block text-center px-4 py-3 text-white hover:bg-sayonara-blue transition duration-300">Inicio</a>
+            <a href="#productos" class="block text-center px-4 py-3 text-white hover:bg-sayonara-blue transition duration-300">Productos</a>
+            <a href="#quienes-somos" class="block text-center px-4 py-3 text-white hover:bg-sayonara-blue transition duration-300">Quiénes Somos</a>
+            <a href="#contacto" class="block text-center px-4 py-3 bg-sayonara-blue text-white font-semibold m-2 rounded-lg">Contacto</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sección de Inicio (Hero) --><section id="inicio" class="h-screen min-h-[600px] flex items-center justify-center text-center bg-cover bg-center" style="background-image: url('banner_inicio.jpg')">
+            <div class="bg-black bg-opacity-50 p-8 md:p-12 rounded-lg">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">ESTILO QUE DEFINE QUIÉN ERES</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8">Descubre la nueva colección de SAYONARA.</p>
+                <a href="#productos" class="bg-white text-sayonara-dark font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-200 transition duration-300">Ver Productos</a>
+            </div>
+        </section>
+
+        <!-- Sección de Productos --><section id="productos" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-sayonara-dark mb-12">Nuestros Productos</h2>
+                
+                <!-- Grid de Productos --><div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 md:gap-8">
+                    
+                    <!-- Producto 1 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="360-backpack-mochila-png.png" alt="Morral SY Negro" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Morral SY Negro</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$599.900 COP</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Producto 2 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="CAMISETA-EXTENDIDA-VERDE-OSCURO-ALGODON-ORGANICO-2_10553288-968b-4051-b940-6fe06cf19a04_900x.png" alt="Camiseta SY Boxyfit Verde" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Camiseta SY Boxyfit Verde</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$260.000 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 3 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="final-camiseta-extendida-marron-png.png" alt="Camiseta SY Café" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Camiseta SY Café</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$230.000 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 4 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="jersey-sueter-sweater-wool-knit-jumper-lana-reciclada-lana-merino-cremallera-png.png" alt="Sueter SY Negro" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Sueter SY Negro</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$490.000 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 5 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="neceser-bolsa-de-viaje-cables-reciclado png.png" alt="Morral SY deluxury" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Morral SY deluxury</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$179.900 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 6 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="pack-tres-camisetas-algodon-organico-sin-logos_720x.png" alt="Pack x3 Camisetas SY" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Pack x3 Camisetas SY</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$586.500 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 7 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="Sabanas.png" alt="Juego de Sábanas SY" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Juego de Sábanas SY</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$299.900 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 8 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="sudadera-negra-png.png" alt="Camibuso SY Negro" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Camibuso SY Negro</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$460.000 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 9 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="sudadera-negra-unisex_460x.webp" alt="Cambibuso Unisex" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Cambibuso Unisex</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$460.000 COP</p>
+                        </div>
+                    </div>
+
+                    <!-- Producto 10 --><div class="bg-white rounded-lg shadow-lg overflow-hidden group">
+                        <img src="tres-culottes-mujer-algodon-organico-mpng.webp" alt="Pack x2 Pantyes SY" class="w-full h-64 object-contain p-4 group-hover:scale-105 transition-transform duration-300">
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg">Pack x2 Pantyes SY</h3>
+                            <p class="text-sayonara-blue font-bold text-md">$195.500 COP</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Publicidad Paga --><section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h3 class="text-sm font-semibold text-center text-gray-400 mb-4 uppercase">Publicidad</h3>
+                <div class="w-full max-w-5xl mx-auto h-48 md:h-64 bg-gray-100 rounded-lg flex items-center justify-center border border-gray-200">
+                    <img src="https://placehold.co/970x250/F0F0F0/777777?text=Espacio+para+Publicidad+Paga" alt="Anuncio" class="w-full h-full object-contain">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Quiénes Somos --><section id="quienes-somos" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 text-center max-w-3xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-sayonara-dark mb-6">Quiénes Somos</h2>
+                <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                    Bienvenido a SAYONARA. Nacimos de la pasión por el diseño y la moda urbana. Creemos que la ropa es más que solo tela; es una forma de expresión, una extensión de tu personalidad.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Nuestra misión es ofrecer piezas únicas y de alta calidad que te acompañen en tu día a día, permitiéndote destacar con confianza y autenticidad.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto --><section id="contacto" class="py-16 md:py-24 bg-sayonara-dark text-white">
+            <div class="container mx-auto px-4 max-w-3xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Ponte en Contacto</h2>
+                
+                <!-- Información de Contacto --><div class="text-center mb-10">
+                    <p class="text-lg text-gray-300">
+                        Email: <a href="mailto:sayonara@streetwear.com" class="text-sayonara-blue hover:underline">sayonara@streetwear.com</a>
+                    </p>
+                    <p class="text-lg text-gray-300">
+                        Teléfono: <a href="tel:+573137442267" class="text-sayonara-blue hover:underline">+57 3137442267</a>
+                    </p>
+                </div>
+
+                <!-- Formulario de Contacto --><form action="mailto:sayonara@streetwear.com" method="POST" enctype="text/plain" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-300">Nombre</label>
+                        <input type="text" id="name" name="name" required
+                               class="mt-1 block w-full px-4 py-3 rounded-lg bg-gray-800 border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-sayonara-blue">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-300">Tu Email</label>
+                        <input type="email" id="email" name="email" required
+                               class="mt-1 block w-full px-4 py-3 rounded-lg bg-gray-800 border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-sayonara-blue">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-300">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required
+                                  class="mt-1 block w-full px-4 py-3 rounded-lg bg-gray-800 border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-sayonara-blue"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit"
+                                class="bg-sayonara-blue text-white font-bold py-3 px-10 rounded-lg text-lg hover:bg-opacity-80 transition duration-300">
+                            Enviar Mensaje
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer --><footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 SAYONARA. Todos los derechos reservados.</p>
+            <!-- Opcional: Iconos de redes sociales --><div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-white">Instagram</a>
+                <a href="#" class="hover:text-white">Facebook</a>
+                <a href="#" class="hover:text-white">TikTok</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para el menú móvil --><script>
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
